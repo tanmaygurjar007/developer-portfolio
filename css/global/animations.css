@@ -1,0 +1,138 @@
+/* Animation and microinteraction orchestration */
+
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes revealDown {
+    from {
+        opacity: 0;
+        transform: translateY(-24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Easing presets */
+:root {
+    --ease-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --ease-in: cubic-bezier(0.42, 0, 1, 1);
+    --ease-out: cubic-bezier(0, 0, 0.58, 1);
+    --ease-in-out: cubic-bezier(0.42, 0, 0.58, 1);
+    --ease-out-cubic: cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+/* Animation timing */
+[data-animate] {
+    animation: revealUp 0.92s var(--ease-out-cubic) 0.12s both;
+}
+
+[data-animate].animate-in {
+    animation-play-state: running;
+}
+
+/* Stagger timing */
+[data-stagger-item] {
+    animation: revealUp 0.92s var(--ease-out-cubic) both;
+    animation-delay: var(--stagger-delay, 0s);
+}
+
+/* Scroll reveal sections */
+[data-section-reveal] {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.9s var(--ease-out-cubic), transform 0.9s var(--ease-out-cubic);
+}
+
+[data-section-reveal].in-view {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Hover lift effect */
+[data-hover-lift] {
+    transition: transform var(--transition-base) var(--ease-smooth), box-shadow var(--transition-base) var(--ease-smooth);
+}
+
+[data-hover-lift]:hover {
+    transform: translateY(var(--hover-y, -8px)) scale(1.01);
+}
+
+/* Button feedback animations */
+.button {
+    position: relative;
+    overflow: hidden;
+}
+
+.button::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.1);
+    opacity: 0;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--transition-fast) var(--ease-out-cubic);
+}
+
+.button:active::before {
+    transform: scaleX(1);
+}
+
+/* Card interaction animations */
+.card {
+    transition: 
+        transform var(--transition-base) var(--ease-smooth),
+        box-shadow var(--transition-base) var(--ease-smooth),
+        border-color var(--transition-base) var(--ease-smooth);
+}
+
+.card::after {
+    transition: opacity var(--transition-base) var(--ease-smooth);
+}
+
+/* Smooth page transitions */
+.site-header {
+    transition: 
+        background var(--transition-base) var(--ease-smooth),
+        border-color var(--transition-base) var(--ease-smooth),
+        box-shadow var(--transition-base) var(--ease-smooth);
+}
+
+/* Accessible motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

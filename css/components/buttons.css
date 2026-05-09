@@ -1,0 +1,33 @@
+/* Button component styles */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.9rem 1.45rem;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #020617;
+    cursor: pointer;
+    transition: transform var(--transition-base), background var(--transition-base), box-shadow var(--transition-base);
+    will-change: transform;
+}
+
+.button:hover,
+.button:focus-visible {
+    transform: translateY(-1px) scale(1.01);
+    background: var(--accent-strong);
+    box-shadow: 0 20px 40px rgba(34, 211, 238, 0.14);
+}
+
+.button--ghost {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.button--ghost:hover,
+.button--ghost:focus-visible {
+    background: rgba(125, 211, 252, 0.08);
+}

@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "On Modular Thinking in Frontend Architecture",
+        "summary": "Principles for designing scalable systems that can grow without becoming rigid.",
+        "content": "The best architectures aren't the most complex, but the most intentional. Separating concerns—CSS from JavaScript, components from features, logic from presentation—creates breathing room for future changes.",
+        "date": "2024-05-08",
+        "tags": ["Architecture", "Design Systems", "Best Practices"]
+    },
+    {
+        "id": 2,
+        "title": "Microinteractions: The Forgotten Art of Delight",
+        "summary": "How subtle animations elevate user experience without overwhelming.",
+        "content": "A 160ms transition or a 2px hover lift seems trivial. But together, they create a cohesive feeling of responsiveness and care. The goal is feedback, not distraction.",
+        "date": "2024-04-15",
+        "tags": ["UX", "Animation", "Design"]
+    },
+    {
+        "id": 3,
+        "title": "CSS Variables as a Design System Language",
+        "summary": "Using CSS custom properties to define and scale design tokens.",
+        "content": "CSS variables give us a single source of truth for spacing, colors, and timing. This is especially powerful when supporting theme switching or responsive scaling.",
+        "date": "2024-03-22",
+        "tags": ["CSS", "Design Tokens", "Scalability"]
+    },
+    {
+        "id": 4,
+        "title": "The Importance of Negative Space",
+        "summary": "Why breathing room matters more than content density.",
+        "content": "Empty space isn't wasted. It's the canvas. Generous margins, consistent line-height, and spacious layouts make content feel intentional rather than crammed.",
+        "date": "2024-02-10",
+        "tags": ["Design", "Layout", "Principles"]
+    },
+    {
+        "id": 5,
+        "title": "Building for GitHub Pages Without Complexity",
+        "summary": "Static sites can be powerful. Keep them simple.",
+        "content": "No build step required. No Node modules. Just HTML, CSS, and Vanilla JS. This portfolio proves that constraints breed clarity.",
+        "date": "2024-01-18",
+        "tags": ["Deployment", "Simplicity", "Frontend"]
+    },
+    {
+        "id": 6,
+        "title": "Accessibility is an Aesthetic",
+        "summary": "Good accessibility makes better design for everyone.",
+        "content": "Clear focus states, semantic HTML, and keyboard navigation aren't afterthoughts. They're foundational to good interface design.",
+        "date": "2023-12-28",
+        "tags": ["Accessibility", "Inclusive Design", "Standards"]
+    }
+]

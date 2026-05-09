@@ -1,0 +1,42 @@
+/* Global CSS variables */
+:root {
+    color-scheme: dark;
+    --bg: #0b1220;
+    --surface: #111827;
+    --surface-soft: #17203a;
+    --surface-strong: #1f2937;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --border: rgba(148, 163, 184, 0.18);
+    --accent: #7dd3fc;
+    --accent-strong: #22d3ee;
+    --shadow: 0 24px 48px rgba(0, 0, 0, 0.22);
+    --shadow-soft: 0 16px 30px rgba(0, 0, 0, 0.18);
+    --radius: 28px;
+    --radius-sm: 18px;
+    --max-width: 1180px;
+    --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --space-xxs: 0.35rem;
+    --space-xs: 0.75rem;
+    --space-sm: 1.25rem;
+    --space-md: 1.75rem;
+    --space-lg: 2.75rem;
+    --space-xl: 4.5rem;
+    --transition-fast: 160ms;
+    --transition-base: 240ms;
+    --transition-slow: 340ms;
+    --header-height: 84px;
+}
+
+:root[data-theme='light'] {
+    color-scheme: light;
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --surface-strong: #e2e8f0;
+    --text: #0f172a;
+    --muted: #64748b;
+    --border: rgba(15, 23, 42, 0.12);
+    --accent: #2563eb;
+    --accent-strong: #1d4ed8;
+}

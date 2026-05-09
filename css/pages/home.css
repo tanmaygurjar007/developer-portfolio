@@ -1,0 +1,75 @@
+/* Home page styles */
+
+.home-page {
+    min-height: calc(100vh - var(--header-height));
+    padding-block: var(--space-xl);
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.9fr);
+    gap: clamp(2rem, 4vw, 3.5rem);
+    align-items: start;
+    padding-block: var(--space-xl);
+}
+
+.hero-copy {
+    max-width: 720px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.24em;
+    color: var(--muted);
+    margin-bottom: 1rem;
+    font-size: 0.88rem;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 46rem;
+    margin-top: 1rem;
+    line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.hero-panel .card {
+    background: rgba(17, 24, 39, 0.98);
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(240px, 1fr));
+    gap: 1.5rem;
+    padding-block: 2.5rem;
+}
+
+.featured-grid .card {
+    min-height: 220px;
+}
+
+@media (max-width: 960px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-panel {
+        order: -1;
+    }
+}
+
+@media (max-width: 720px) {
+    .hero {
+        gap: var(--space-lg);
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+}

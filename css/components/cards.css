@@ -1,0 +1,62 @@
+/* Card component styles */
+.card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid rgba(125, 211, 252, 0.08);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    box-shadow: var(--shadow-soft);
+    transition:
+        transform var(--transition-base) var(--ease-smooth),
+        box-shadow var(--transition-base) var(--ease-smooth),
+        border-color var(--transition-base) var(--ease-smooth);
+    overflow: hidden;
+}
+
+.card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background: radial-gradient(circle at top left, rgba(125, 211, 252, 0.08), transparent 40%);
+    opacity: 0;
+    transition: opacity var(--transition-base) var(--ease-smooth);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 36px 80px rgba(0, 0, 0, 0.25);
+    border-color: rgba(125, 211, 252, 0.22);
+}
+
+.card:hover::after {
+    opacity: 1;
+}
+
+.card h2 {
+    margin-bottom: 0.85rem;
+}
+
+.card p {
+    color: var(--muted);
+    line-height: 1.85;
+}
+
+.card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+}
+
+.tag {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: rgba(125, 211, 252, 0.08);
+    color: var(--accent);
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.025em;
+}

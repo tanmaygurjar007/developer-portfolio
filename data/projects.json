@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "Design System Architecture",
+        "description": "Built a modular design system with CSS variables, component patterns, and dark/light themes. Focused on scalability and maintainability across multiple projects.",
+        "tags": ["Design", "CSS", "Systems"],
+        "year": 2024,
+        "url": "#"
+    },
+    {
+        "id": 2,
+        "title": "Personal Knowledge Portal",
+        "description": "Vanilla JS portfolio with responsive navigation, theme switching, and modular component architecture. Optimized for GitHub Pages deployment with zero dependencies.",
+        "tags": ["JavaScript", "Frontend", "Architecture"],
+        "year": 2024,
+        "url": "#"
+    },
+    {
+        "id": 3,
+        "title": "Micro-interactions Framework",
+        "description": "CSS animation library focused on smooth transitions, staggered reveals, and subtle hover effects. Designed for performance and accessibility.",
+        "tags": ["Animation", "CSS", "UX"],
+        "year": 2024,
+        "url": "#"
+    },
+    {
+        "id": 4,
+        "title": "Semantic Content Structure",
+        "description": "Explored hierarchical content organization, information architecture patterns, and accessible markup for complex digital products.",
+        "tags": ["Content", "Accessibility", "Structure"],
+        "year": 2023,
+        "url": "#"
+    },
+    {
+        "id": 5,
+        "title": "Typography Scale System",
+        "description": "Developed a fluid typography scale using CSS clamp() for responsive sizing. Achieved visual hierarchy without media queries.",
+        "tags": ["Typography", "Responsive", "CSS"],
+        "year": 2023,
+        "url": "#"
+    },
+    {
+        "id": 6,
+        "title": "Modular Component Library",
+        "description": "Created reusable component patterns with isolated styling and behavior. Documented patterns for scalable team development.",
+        "tags": ["Components", "Documentation", "Systems"],
+        "year": 2023,
+        "url": "#"
+    }
+]

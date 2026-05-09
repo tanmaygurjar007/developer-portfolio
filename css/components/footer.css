@@ -1,0 +1,11 @@
+/* Footer component styles */
+.footer {
+    padding-block: 2rem;
+    color: var(--muted);
+    text-align: center;
+}
+
+.footer p {
+    max-width: 56rem;
+    margin-inline: auto;
+}

@@ -1,12 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Knowledge Portfolio</title>
+    <link rel="stylesheet" href="css/global/reset.css" />
+    <link rel="stylesheet" href="css/global/variables.css" />
+    <link rel="stylesheet" href="css/global/typography.css" />
+    <link rel="stylesheet" href="css/global/layout.css" />
+    <link rel="stylesheet" href="css/global/animations.css" />
+    <link rel="stylesheet" href="css/global/microinteractions.css" />
+    <link rel="stylesheet" href="css/components/navbar.css" />
+    <link rel="stylesheet" href="css/components/hero.css" />
+    <link rel="stylesheet" href="css/components/cards.css" />
+    <link rel="stylesheet" href="css/components/footer.css" />
+    <link rel="stylesheet" href="css/components/buttons.css" />
+    <link rel="stylesheet" href="css/components/search.css" />
+    <link rel="stylesheet" href="css/components/interactions.css" />
+    <link rel="stylesheet" href="css/pages/home.css" />
 </head>
-<body>
-    <script src="script.js"></script>
+<body class="theme-dark">
+    <div class="app-shell">
+        <header class="site-header">
+            <div class="container header-inner">
+                <a href="index.html" class="brand">Your Name</a>
+                <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                    <span class="nav-toggle__bar"></span>
+                </button>
+                <nav class="navbar" aria-label="Primary navigation" data-navbar>
+                    <a href="index.html" data-nav-link>Home</a>
+                    <a href="pages/projects.html" data-nav-link>Projects</a>
+                    <a href="pages/notes.html" data-nav-link>Notes</a>
+                    <a href="pages/about.html" data-nav-link>About</a>
+                    <button type="button" class="button button--ghost" data-theme-toggle>Theme</button>
+                </nav>
+            </div>
+        </header>
+
+        <main class="home-page">
+            <section class="hero container">
+                <div class="hero-copy">
+                    <p class="eyebrow">Personal knowledge portfolio</p>
+                    <h1>Minimal interface for stories, projects, and notes.</h1>
+                    <p class="hero-description">
+                        A modern, responsive, and modular starter site for technical writers, engineers, and self-directed learners.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="pages/projects.html" class="button">View projects</a>
+                        <a href="pages/notes.html" class="button button--ghost">Read notes</a>
+                    </div>
+                </div>
+                <aside class="hero-panel">
+                    <div class="card">
+                        <h2>Latest update</h2>
+                        <p>Dark mode, responsive layout, and modular component architecture ready for scaling.</p>
+                    </div>
+                </aside>
+            </section>
+
+            <section class="featured-grid container">
+                <article class="card" data-card>
+                    <h2>Modular structure</h2>
+                    <p>Reusable CSS and JavaScript modules with isolated behavior and styling.</p>
+                </article>
+                <article class="card" data-card>
+                    <h2>Responsive design</h2>
+                    <p>Built with flexible layout systems for desktop and mobile devices.</p>
+                </article>
+                <article class="card" data-card>
+                    <h2>GitHub Pages ready</h2>
+                    <p>A static HTML/CSS/JS architecture optimized for easy deployment.</p>
+                </article>
+            </section>
+        </main>
+
+        <footer class="footer container">
+            <p>Built with HTML, CSS, and Vanilla JavaScript — designed for future React/Next.js migration.</p>
+        </footer>
+    </div>
+
+    <script type="module" src="js/core/app.js"></script>
 </body>
 </html>
